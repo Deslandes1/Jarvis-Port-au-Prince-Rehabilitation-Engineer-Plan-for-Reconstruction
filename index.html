@@ -83,7 +83,7 @@
     }
 
     .subtitle {
-      max-width: 820px;
+      max-width: 880px;
       color: var(--muted);
       font-size: 1.05rem;
       margin-bottom: 24px;
@@ -137,7 +137,7 @@
     .section-desc {
       color: var(--muted);
       margin-bottom: 22px;
-      max-width: 820px;
+      max-width: 860px;
     }
 
     /* Stats */
@@ -169,7 +169,7 @@
     /* Map */
     #map {
       width: 100%;
-      height: 460px;
+      height: 500px;
       border-radius: var(--radius);
       border: 1px solid var(--border);
       overflow: hidden;
@@ -249,12 +249,12 @@
     }
 
     .card h3 {
-      font-size: 1.08rem;
+      font-size: 1.06rem;
       color: #fff;
     }
 
     .pill {
-      font-size: 0.74rem;
+      font-size: 0.72rem;
       padding: 4px 10px;
       border-radius: 999px;
       font-weight: 600;
@@ -268,16 +268,17 @@
     .pill-street { background: rgba(245, 158, 11, 0.18); color: #fcd34d; border-color: rgba(245, 158, 11, 0.4); }
     .pill-airport { background: rgba(0, 212, 255, 0.18); color: #7dd3fc; border-color: rgba(0, 212, 255, 0.4); }
     .pill-housing { background: rgba(251, 146, 60, 0.18); color: #fdba74; border-color: rgba(251, 146, 60, 0.4); }
+    .pill-coastal { background: rgba(56, 189, 248, 0.18); color: #bae6fd; border-color: rgba(56, 189, 248, 0.4); }
 
     .card p {
       color: var(--muted);
-      font-size: 0.93rem;
+      font-size: 0.92rem;
     }
 
     .card ul {
       padding-left: 18px;
       color: #cfe0f5;
-      font-size: 0.9rem;
+      font-size: 0.89rem;
     }
 
     .card ul li {
@@ -295,7 +296,7 @@
       width: 100%;
       border-collapse: collapse;
       background: var(--bg-card);
-      min-width: 680px;
+      min-width: 720px;
     }
 
     th, td {
@@ -349,37 +350,37 @@
 
   <header>
     <div class="container">
-      <div class="badge">Jarvis Global Technology Website • Civil & Urban Rehabilitation</div>
+      <div class="badge">Jarvis Global Technology Website • Full Corridor Engineering Plan</div>
       <h1>Jarvis Port-au-Prince Rehabilitation Engineer Plan for Reconstruction</h1>
       <p class="subtitle">
-        A structured engineering blueprint for rebuilding the damaged Port-au-Prince corridor—from
-        <strong>Saint-Gérard Catholic Church</strong>, the <strong>Sanatorium Hospital</strong>, and
-        <strong>Sainte-Bernadette Catholic Church (Martissant)</strong>, forward through
-        <strong>Portail Léogâne</strong>, <strong>Champ de Mars</strong>, and <strong>Downtown (La Ville)</strong>,
+        A comprehensive engineering reconstruction plan covering the entire destroyed corridor—from
+        <strong>Carrefour</strong> (Bizoton, Thor, Fontamara, Martissant) and the <strong>Sea / Bayfront (La Mer, Boulevard Harry Truman)</strong>,
+        past <strong>Sainte-Bernadette Catholic Church</strong>, <strong>Sanatorium Hospital</strong>, and <strong>Saint-Gérard Catholic Church</strong>,
+        through <strong>Portail Léogâne</strong>, <strong>Champ de Mars</strong>, and <strong>Downtown (La Ville)</strong>,
         out to <strong>Toussaint Louverture International Airport</strong> and <strong>Delmas 19</strong>.
       </p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="#corridor-map">Explore Corridor Map</a>
-        <a class="btn btn-secondary" href="#rehab-inventory">View Asset Rehabilitation</a>
+        <a class="btn btn-primary" href="#corridor-map">Explore Full Corridor Map</a>
+        <a class="btn btn-secondary" href="#rehab-inventory">View All 15+ Named Sites</a>
         <a class="btn btn-secondary" href="#author-info">Project Lead & Contact</a>
       </div>
 
       <div class="stats-grid">
         <div class="stat-card">
-          <div class="stat-value">4 Zones</div>
-          <div class="stat-label">Martissant → Portail/Champ de Mars → La Ville → Airport/Delmas 19</div>
+          <div class="stat-value">Sea to Airport</div>
+          <div class="stat-label">Carrefour → Martissant → Sea/La Mer → La Ville → Delmas 19 → Airport</div>
         </div>
         <div class="stat-card">
-          <div class="stat-value">8+ Pillars</div>
-          <div class="stat-label">Churches, Hospitals, Parks, Streets, Drainage, Power, Housing, Transit</div>
+          <div class="stat-value">15 Sites</div>
+          <div class="stat-label">Churches, Hospitals, Parks, Streets, Coastal Bay, Homes, Markets</div>
         </div>
         <div class="stat-card">
           <div class="stat-value">3 Phases</div>
-          <div class="stat-label">Emergency Stabilization, Structural Reconstruction, Smart Urban Upgrade</div>
+          <div class="stat-label">Stabilization, Seismic Reconstruction, Resilient Smart Infrastructure</div>
         </div>
         <div class="stat-card">
-          <div class="stat-value">Resilient Build</div>
-          <div class="stat-label">Seismic, Hurricane, Flood-Drainage & Solar-Microgrid Ready</div>
+          <div class="stat-value">Zero Gaps</div>
+          <div class="stat-label">Coastal drainage, roads, power, housing & heritage restored together</div>
         </div>
       </div>
     </div>
@@ -389,30 +390,32 @@
 
     <!-- Interactive Map -->
     <section id="corridor-map">
-      <h2 class="section-title">1. Interactive Reconstruction Corridor Map</h2>
+      <h2 class="section-title">1. Interactive Reconstruction Corridor Map (Carrefour & Sea to Airport / Delmas 19)</h2>
       <p class="section-desc">
-        Approximate geographic alignment across the Port-au-Prince rehabilitation corridor. Click any marker to view the specific asset and its engineering rehabilitation scope.
+        Approximate geographic alignment across the full Port-au-Prince coastal and inland rehabilitation corridor. Click any marker to view the specific asset and its engineering rehabilitation scope.
       </p>
-      <div id="map" aria-label="Port-au-Prince rehabilitation corridor map"></div>
+      <div id="map" aria-label="Port-au-Prince to Carrefour rehabilitation corridor map"></div>
       <div class="legend">
         <span><i class="dot" style="background:#a855f7;"></i> Churches & Heritage</span>
         <span><i class="dot" style="background:#ef4444;"></i> Hospitals & Clinics</span>
         <span><i class="dot" style="background:#22c55e;"></i> Parks & Public Plazas</span>
         <span><i class="dot" style="background:#f59e0b;"></i> Streets & Corridors</span>
+        <span><i class="dot" style="background:#38bdf8;"></i> Sea / Coastal & Port</span>
         <span><i class="dot" style="background:#00d4ff;"></i> Airport & Logistics</span>
-        <span><i class="dot" style="background:#fb923c;"></i> Housing & Mixed Districts</span>
+        <span><i class="dot" style="background:#fb923c;"></i> Housing & Markets</span>
       </div>
     </section>
 
     <!-- Inventory & Different Rehabilitation Plans -->
     <section id="rehab-inventory">
-      <h2 class="section-title">2. Named Sites & Specific Rehabilitation Engineering Plans</h2>
+      <h2 class="section-title">2. Complete Inventory of Destroyed Zones & Tailored Rehabilitation Plans</h2>
       <p class="section-desc">
-        Each historic landmark, neighborhood, street, hospital, church, and public park in the corridor receives a dedicated rehabilitation method tailored to its structural role and community need.
+        Every area from the southern gateway in <strong>Carrefour</strong> along the <strong>seafront</strong> and through <strong>Downtown Port-au-Prince</strong> to the <strong>Airport & Delmas 19</strong> has a distinct engineering specification.
       </p>
 
       <div class="filters" role="group" aria-label="Filter rehabilitation sites by category">
-        <button class="filter-btn active" data-filter="all">All Sites</button>
+        <button class="filter-btn active" data-filter="all">All Sites (15)</button>
+        <button class="filter-btn" data-filter="coastal">Sea & Coastal</button>
         <button class="filter-btn" data-filter="church">Churches</button>
         <button class="filter-btn" data-filter="hospital">Hospitals</button>
         <button class="filter-btn" data-filter="park">Parks & Plazas</button>
@@ -423,16 +426,84 @@
 
       <div class="grid" id="cards-grid">
 
+        <!-- CARREFOUR & SOUTHERN APPROACH -->
+        <article class="card" data-category="housing">
+          <div class="card-header">
+            <h3>Carrefour Center, Thor & Côte-Plage</h3>
+            <span class="pill pill-housing">Housing</span>
+          </div>
+          <p><strong>Rehabilitation Type:</strong> Residential block rebuild, commercial markets & municipal services.</p>
+          <ul>
+            <li>Confined masonry seismic retrofits for damaged family homes and apartments.</li>
+            <li>Rebuild municipal market stalls, potable water kiosks, and solid-waste transfer stations.</li>
+            <li>Flood-channel clearing from hillside ravines to the coast.</li>
+          </ul>
+        </article>
+
+        <article class="card" data-category="street">
+          <div class="card-header">
+            <h3>Route Nationale #2 (Carrefour → Bizoton → Fontamara → Martissant)</h3>
+            <span class="pill pill-street">Street</span>
+          </div>
+          <p><strong>Rehabilitation Type:</strong> Primary southern highway reconstruction & safety lighting.</p>
+          <ul>
+            <li>Full asphalt resurfacing, reinforced shoulders, and retaining walls along slopes.</li>
+            <li>Raised crosswalks, bus/tap-tap bays, and solar LED lighting every 30 meters.</li>
+            <li>Covered storm-water box culverts to stop washouts during hurricane season.</li>
+          </ul>
+        </article>
+
+        <article class="card" data-category="housing">
+          <div class="card-header">
+            <h3>Bizoton & Fontamara Residential Districts</h3>
+            <span class="pill pill-housing">Housing</span>
+          </div>
+          <p><strong>Rehabilitation Type:</strong> Hillside stabilization, housing & neighborhood feeder lanes.</p>
+          <ul>
+            <li>Slope drainage trenches and gabion retaining walls to protect hillside homes.</li>
+            <li>Rehabilitate community schools, corner shops, and residential power lines.</li>
+            <li>Paved pedestrian stairways and safe access alleys for emergency vehicles.</li>
+          </ul>
+        </article>
+
+        <!-- SEAFRONT & BAY -->
+        <article class="card" data-category="coastal">
+          <div class="card-header">
+            <h3>Boulevard Harry Truman (Bicentenaire / Seafront)</h3>
+            <span class="pill pill-coastal">Sea / Coastal</span>
+          </div>
+          <p><strong>Rehabilitation Type:</strong> Coastal highway, seawall protection & bayfront promenade.</p>
+          <ul>
+            <li>Reinforced seawall and riprap wave-break along the Bay of Port-au-Prince.</li>
+            <li>Rebuild coastal roadway lanes, drainage outfalls with debris screens, and bike/walk paths.</li>
+            <li>Solar waterfront lighting and public green spaces facing the sea.</li>
+          </ul>
+        </article>
+
+        <article class="card" data-category="coastal">
+          <div class="card-header">
+            <h3>Port-au-Prince Bayfront, Wharf & Coastal Markets (La Mer)</h3>
+            <span class="pill pill-coastal">Sea / Coastal</span>
+          </div>
+          <p><strong>Rehabilitation Type:</strong> Maritime logistics, sanitation & artisanal fisheries support.</p>
+          <ul>
+            <li>Clear sunken/damaged debris near the shoreline and stabilize small-boat landings.</li>
+            <li>Install cold-storage docks, clean water stations, and coastal waste traps.</li>
+            <li>Storm-surge barrier planning integrated with downtown drainage outlets.</li>
+          </ul>
+        </article>
+
+        <!-- MARTISSANT TO SAINT-GERARD -->
         <article class="card" data-category="church">
           <div class="card-header">
-            <h3>Saint-Gérard Catholic Church (Carrefour-Feuilles / Corridor Anchor)</h3>
+            <h3>Sainte-Bernadette Catholic Church (Martissant)</h3>
             <span class="pill pill-church">Church</span>
           </div>
-          <p><strong>Rehabilitation Type:</strong> Seismic heritage restoration & community shelter retrofit.</p>
+          <p><strong>Rehabilitation Type:</strong> Structural stabilization, sanctuary rebuild & courtyard drainage.</p>
           <ul>
-            <li>Structural assessment of foundations, masonry walls, and roof trusses.</li>
-            <li>Reinforced-concrete tie beams and hurricane-rated roofing.</li>
-            <li>Solar lighting, acoustic upgrade, and emergency water cistern.</li>
+            <li>Complete perimeter drainage to prevent hillside runoff erosion.</li>
+            <li>Rebuild sanctuary seating, electrical wiring, and bell/facade reinforcement.</li>
+            <li>Safe pedestrian lighting connecting to adjacent residential lanes.</li>
           </ul>
         </article>
 
@@ -451,17 +522,18 @@
 
         <article class="card" data-category="church">
           <div class="card-header">
-            <h3>Sainte-Bernadette Catholic Church (Martissant)</h3>
+            <h3>Saint-Gérard Catholic Church</h3>
             <span class="pill pill-church">Church</span>
           </div>
-          <p><strong>Rehabilitation Type:</strong> Structural stabilization, sanctuary rebuild & courtyard drainage.</p>
+          <p><strong>Rehabilitation Type:</strong> Seismic heritage restoration & community shelter retrofit.</p>
           <ul>
-            <li>Complete perimeter drainage to prevent hillside runoff erosion.</li>
-            <li>Rebuild sanctuary seating, electrical wiring, and bell/facade reinforcement.</li>
-            <li>Safe pedestrian lighting connecting to adjacent residential lanes.</li>
+            <li>Structural assessment of foundations, masonry walls, and roof trusses.</li>
+            <li>Reinforced-concrete tie beams and hurricane-rated roofing.</li>
+            <li>Solar lighting, acoustic upgrade, and emergency water cistern.</li>
           </ul>
         </article>
 
+        <!-- PORTAIL LEOGANE & DOWNTOWN -->
         <article class="card" data-category="street">
           <div class="card-header">
             <h3>Portail Léogâne Junction & Arterial Axis</h3>
@@ -471,7 +543,7 @@
           <ul>
             <li>Sub-base compaction and reinforced asphalt/concrete wearing course.</li>
             <li>Covered storm drains, silt traps, and raised pedestrian crosswalks.</li>
-            <li>Dedicated bus/tap-tap pull-outs and LED street lighting.</li>
+            <li>Dedicated transit pull-outs connecting Route Nationale #2 to La Ville.</li>
           </ul>
         </article>
 
@@ -503,14 +575,41 @@
 
         <article class="card" data-category="street">
           <div class="card-header">
-            <h3>Downtown Street Grid (Grand'Rue / Boulevard Jean-Jacques Dessalines / Connecting Avenues)</h3>
+            <h3>Downtown Street Grid (Grand'Rue / Blvd. Jean-Jacques Dessalines)</h3>
             <span class="pill pill-street">Street</span>
           </div>
           <p><strong>Rehabilitation Type:</strong> Complete-streets reconstruction & underground utility ducts.</p>
           <ul>
-            <li>Uniform drainage canals connecting downhill toward the bay with trash screens.</li>
+            <li>Uniform drainage canals connecting downhill directly to the Bay with trash screens.</li>
             <li>Underground conduits for fiber-optic internet and electrical distribution.</li>
             <li>ADA-friendly sidewalks, curb ramps, signage, and intersection signals.</li>
+          </ul>
+        </article>
+
+        <article class="card" data-category="housing">
+          <div class="card-header">
+            <h3>Bel Air / La Saline / Wharf Jérémie Transition Zones</h3>
+            <span class="pill pill-housing">Housing</span>
+          </div>
+          <p><strong>Rehabilitation Type:</strong> Community upgrading, sanitation, water & safe access roads.</p>
+          <ul>
+            <li>Clean water distribution, public sanitation blocks, and drainage clearing.</li>
+            <li>Solar street lighting on all main pedestrian and commercial corridors.</li>
+            <li>Upgraded vocational training kiosks and small-business market pads.</li>
+          </ul>
+        </article>
+
+        <!-- AIRPORT & DELMAS 19 -->
+        <article class="card" data-category="housing">
+          <div class="card-header">
+            <h3>Delmas 19 (Residential Blocks, Commercial Strip & Side Streets)</h3>
+            <span class="pill pill-housing">Housing</span>
+          </div>
+          <p><strong>Rehabilitation Type:</strong> Neighborhood-scale housing retrofit, water & power restoration.</p>
+          <ul>
+            <li>Rehabilitate damaged family homes with confined masonry and reinforced slabs.</li>
+            <li>Repair feeder streets, potable water lines, and neighborhood transformers.</li>
+            <li>Community pocket park, youth learning kiosk, and solar streetlamps.</li>
           </ul>
         </article>
 
@@ -527,19 +626,6 @@
           </ul>
         </article>
 
-        <article class="card" data-category="housing">
-          <div class="card-header">
-            <h3>Delmas 19 (Residential Blocks, Commercial Strip & Side Streets)</h3>
-            <span class="pill pill-housing">Housing</span>
-          </div>
-          <p><strong>Rehabilitation Type:</strong> Neighborhood-scale housing retrofit, water & power restoration.</p>
-          <ul>
-            <li>Rehabilitate damaged family homes with confined masonry and reinforced slabs.</li>
-            <li>Repair feeder streets, potable water lines, and neighborhood transformers.</li>
-            <li>Community pocket park, youth learning kiosk, and solar streetlamps.</li>
-          </ul>
-        </article>
-
       </div>
     </section>
 
@@ -547,7 +633,7 @@
     <section id="phases">
       <h2 class="section-title">3. Three-Phase Engineering Execution Roadmap</h2>
       <p class="section-desc">
-        A practical sequence ensuring life-safety, clean access, and durable infrastructure before long-term modernization.
+        A practical sequence ensuring life-safety, clean coastal/highway access, and durable infrastructure before long-term modernization.
       </p>
 
       <div class="table-wrap">
@@ -564,20 +650,20 @@
             <tr>
               <td><strong>Phase 1: Emergency Stabilization</strong></td>
               <td>Months 0 – 6</td>
-              <td>Rubble clearance, structural safety tagging, temporary lighting, drainage unclogging, water/sanitation restoration.</td>
-              <td>Martissant corridor, Portail Léogâne, Sanatorium Hospital, Delmas 19 feeders</td>
+              <td>Rubble clearance, ravine/drainage unclogging, seawall breach repairs, temporary solar lighting, water/sanitation restoration.</td>
+              <td>Carrefour / RN#2, Martissant, Blvd. Harry Truman (Sea), Portail Léogâne, Sanatorium Hospital</td>
             </tr>
             <tr>
               <td><strong>Phase 2: Core Structural Rebuild</strong></td>
               <td>Months 6 – 24</td>
-              <td>Seismic retrofits, reinforced roads, church & hospital reconstruction, safe housing blocks, public markets.</td>
-              <td>Saint-Gérard, Sainte-Bernadette, La Ville street grid, Champ de Mars plazas</td>
+              <td>Seismic retrofits, reinforced roads & culverts, church & hospital reconstruction, safe housing blocks, public markets.</td>
+              <td>Bizoton, Fontamara, Saint-Gérard, Sainte-Bernadette, La Ville, Champ de Mars, Delmas 19</td>
             </tr>
             <tr>
               <td><strong>Phase 3: Smart & Resilient Upgrade</strong></td>
               <td>Months 24 – 48</td>
-              <td>Solar microgrids, underground fiber conduits, permeable green parks, transit integration, digital monitoring.</td>
-              <td>Toussaint Louverture Airport corridor, Champ de Mars civic hub, Delmas 19 smart nodes</td>
+              <td>Solar microgrids, underground fiber conduits, coastal promenade & flood resilience, permeable parks, transit integration.</td>
+              <td>Bayfront / La Mer, Toussaint Louverture Airport corridor, Champ de Mars civic hub, Carrefour smart nodes</td>
             </tr>
           </tbody>
         </table>
@@ -639,8 +725,7 @@
   ></script>
 
   <script>
-    // Initialize map centered on Port-au-Prince corridor
-    const map = L.map("map").setView([18.545, -72.332], 13);
+    const map = L.map("map").setView([18.545, -72.345], 12);
 
     L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
       maxZoom: 19,
@@ -652,17 +737,35 @@
       hospital: "#ef4444",
       park: "#22c55e",
       street: "#f59e0b",
+      coastal: "#38bdf8",
       airport: "#00d4ff",
       housing: "#fb923c"
     };
 
-    // Approximate coordinates for corridor visualization
     const sites = [
       {
-        name: "Saint-Gérard Catholic Church",
-        coords: [18.5322, -72.3408],
+        name: "Carrefour Center (Thor / Côte-Plage)",
+        coords: [18.5345, -72.4000],
+        type: "housing",
+        plan: "Seismic housing rebuilds, municipal markets, water kiosks & ravine drainage."
+      },
+      {
+        name: "Bizoton & Fontamara",
+        coords: [18.5315, -72.3765],
+        type: "housing",
+        plan: "Hillside retaining walls, slope drainage, schools & emergency feeder lanes."
+      },
+      {
+        name: "Route Nationale #2 (Southern Axis)",
+        coords: [18.5280, -72.3650],
+        type: "street",
+        plan: "Full resurfacing, reinforced culverts, crosswalks & solar LED streetlamps."
+      },
+      {
+        name: "Sainte-Bernadette Catholic Church (Martissant)",
+        coords: [18.5250, -72.3565],
         type: "church",
-        plan: "Seismic heritage restoration, tie-beams, hurricane-rated roof & solar cistern."
+        plan: "Sanctuary stabilization, perimeter hillside drainage & safe pedestrian lighting."
       },
       {
         name: "Sanatorium Hospital",
@@ -671,10 +774,22 @@
         plan: "Clinical ward reconstruction, solar/battery microgrid & ambulance bay access."
       },
       {
-        name: "Sainte-Bernadette Catholic Church (Martissant)",
-        coords: [18.5250, -72.3565],
+        name: "Saint-Gérard Catholic Church",
+        coords: [18.5322, -72.3408],
         type: "church",
-        plan: "Sanctuary stabilization, perimeter hillside drainage & safe pedestrian lighting."
+        plan: "Seismic heritage restoration, tie-beams, hurricane-rated roof & solar cistern."
+      },
+      {
+        name: "Boulevard Harry Truman (Seafront / Bicentenaire)",
+        coords: [18.5390, -72.3525],
+        type: "coastal",
+        plan: "Reinforced seawall, coastal roadway rebuild, drainage outfalls & bayfront promenade."
+      },
+      {
+        name: "Port-au-Prince Bayfront & Coastal Markets (La Mer)",
+        coords: [18.5495, -72.3510],
+        type: "coastal",
+        plan: "Shoreline debris clearance, cold-storage docks & storm-surge drainage screens."
       },
       {
         name: "Portail Léogâne Junction",
@@ -693,6 +808,12 @@
         coords: [18.5465, -72.3415],
         type: "housing",
         plan: "Debris clearance, seismic housing blocks, covered markets & complete streets."
+      },
+      {
+        name: "Bel Air / La Saline / Wharf Jérémie",
+        coords: [18.5540, -72.3420],
+        type: "housing",
+        plan: "Clean water, public sanitation, solar lighting & safe access corridors."
       },
       {
         name: "Delmas 19 Neighborhood",
@@ -726,7 +847,6 @@
         );
     });
 
-    // Draw corridor polyline
     L.polyline(routeCoords, {
       color: "#00d4ff",
       weight: 3,
@@ -736,7 +856,6 @@
 
     map.fitBounds(routeCoords, { padding: [36, 36] });
 
-    // Filter cards
     const filterButtons = document.querySelectorAll(".filter-btn");
     const cards = document.querySelectorAll("#cards-grid .card");
 
